@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ReactivClipKit",
-            url: "https://cdn.reactivapp.com/downloads/reactiv-clip-kit/ReactivClipKit-2.3.2611161.xcframework.zip",
-            checksum: "0e1ab0e543f4457e973dfdcd4e99222e87723b4bc9629db51726a80dc5caaf96"
+            url: "https://cdn.reactivapp.com/downloads/reactiv-clip-kit/ReactivClipKit-2.3.2612151.xcframework.zip",
+            checksum: "abf8ae5872b3dbde7520a31cebfbdb8b23f472b7ba25602d0fa0615b168651d0"
         )
     ]
 ) 
