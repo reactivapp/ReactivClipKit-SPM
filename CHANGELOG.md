@@ -2,6 +2,11 @@
 
 All notable changes to ReactivClipKit will be documented in this file.
 
+## 2.3.2612161
+
+Supersedes 2.3.2612151, which contained V3. Restores the V2 SDK for iOS 16 and routes purchases through the product page for stores requiring seat selection.
+
+
 ## 2.3.2612151
 
 New features and improvements
