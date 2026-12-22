@@ -2,6 +2,10 @@
 
 All notable changes to ReactivClipKit will be documented in this file.
 
+## 2.3.2612221
+
+Rebuilt 2.3.2612161 with Xcode 26.3 (Swift 6.2.4) for iOS 16 and later. Includes arm64 device and arm64 simulator slices. Intel simulators are not included. No SDK source changes from 2.3.2612161. The seat delivery fix routes shoppers through the product page so they must enter a row and seat.
+
 ## 2.3.2612161
 
 Supersedes 2.3.2612151, which contained V3. Restores the V2 SDK for iOS 16 and routes purchases through the product page for stores requiring seat selection.

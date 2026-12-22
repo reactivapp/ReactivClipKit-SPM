@@ -1,7 +1,7 @@
 // swift-tools-version:5.7
 import PackageDescription
 
-// Version: 2.3.2612161 (Major.Minor.DateBuild format)
+// Version: 2.3.2612221 (Major.Minor.DateBuild format)
 let package = Package(
     name: "ReactivClipKit",
     platforms: [
@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ReactivClipKit",
-            url: "https://cdn.reactivapp.com/downloads/reactiv-clip-kit/ReactivClipKit-2.3.2612161.xcframework.zip",
-            checksum: "cb6f076cfb23490e2f33c514ac0e323c0c79547da7d529b2388b46ffc30ae25a"
+            url: "https://cdn.reactivapp.com/downloads/reactiv-clip-kit/ReactivClipKit-2.3.2612221.xcframework.zip",
+            checksum: "a147f37c340f89682a3ef3eb58e908e04131e87ca48f2151e1ded695a89d0f04"
         )
     ]
 ) 
